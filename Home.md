@@ -10,6 +10,7 @@ The following are our current subsystems:
 4. Lift (Not Started)
 
 Here are our current TODOs concerning the code:
+- Add limit switch break to intake
 - Create code for lift once the parts are chosen
 - Fix the constants class (please, someone organizes this!)
 - Experimentally make PID once intake is made; watch [link](https://www.youtube.com/watch?v=dZ8lzDi3cXY&list=LL&index=4&t=527s&ab_channel=PIDExplainedTeam)
